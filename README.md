@@ -12,7 +12,9 @@
 
 - unsure about my stance on ai, but i still prefer handcoding (for the joy of it)
 
-- check out my portfolio: [ponleou.cc](https://ponleou.cc)<br/>or my local forgejo host: [forge.ponleou.cc](https://forge.ponleou.cc)
+- check out my portfolio: [ponleou.cc](https://ponleou.cc)
+
+[![github](https://img.shields.io/badge/github-0d1117?logo=github)](https://github.com/ponleou) [![codeberg](https://img.shields.io/badge/codeberg-2185d0?logo=codeberg&logoColor=white)](https://codeberg.org/ponleou) [![forgejo](https://img.shields.io/badge/forgejo-1e1e2e?logo=forgejo&logoColor=f5e0dc)](https://forge.ponleou.cc/ponleou)
 
 <h3 align="center">『 tech stack 』</h3>
 
