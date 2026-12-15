@@ -1,6 +1,4 @@
-**[18-12-2025]** My GitHub contains mirror repositories only.
-
-[![Please don't upload to GitHub](https://nogithub.codeberg.page/badge.svg)](https://nogithub.codeberg.page)
+**[18-12-2025]** GitHub only contains mirror repositories.
 
 ---
 
